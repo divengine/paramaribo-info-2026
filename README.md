@@ -7,7 +7,7 @@
 | Bank | USD Buy | USD Sell | EUR Buy | EUR Sell |
 |------|---------|----------|---------|----------|
 | Central Bank | 37.21 | 37.26 | 40.33 | 40.77 |
-| Central Money Exchange | 37.25 | 37.50 | 40.00 | 40.90 |
+| Central Money Exchange | 37.35 | 37.70 | 40.00 | 40.90 |
 | DSB | 36.81 | 37.56 | 39.93 | 40.74 |
 | Finabank | 37.10 | 37.77 | 40.43 | 41.27 |
 | Godo | 37.33 | 37.77 | 40.28 | 41.27 |
@@ -283,16 +283,16 @@
 | Central Bank | EUR | 40.30 | 40.37 | 40.04 |
 | Central Bank | USD | 37.23 | 37.26 | 37.21 |
 | Central Money Exchange | EUR | 40.07 | 40.15 | 40.00 |
-| Central Money Exchange | USD | 37.25 | 37.30 | 37.25 |
+| Central Money Exchange | USD | 37.25 | 37.35 | 37.25 |
 | DSB | EUR | 40.27 | 40.46 | 39.93 |
 | DSB | EUR/USD | 1.07 | 1.08 | 1.06 |
-| DSB | USD | 36.86 | 36.88 | 36.81 |
+| DSB | USD | 36.85 | 36.88 | 36.81 |
 | Finabank | EUR | 40.43 | 40.43 | 40.43 |
 | Finabank | USD | 36.98 | 37.10 | 36.98 |
-| Godo | EUR | 40.44 | 40.66 | 40.28 |
+| Godo | EUR | 40.43 | 40.66 | 40.28 |
 | Godo | USD | 37.04 | 37.33 | 36.98 |
 | Hakrinbank | EUR | 40.40 | 40.50 | 40.40 |
-| Hakrinbank | USD | 37.10 | 37.30 | 37.10 |
+| Hakrinbank | USD | 37.11 | 37.30 | 37.10 |
 | VCB Bank | EUR | 40.33 | 40.35 | 40.20 |
 | VCB Bank | USD | 37.06 | 37.10 | 37.05 |
 
