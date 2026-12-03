@@ -283,8 +283,8 @@
 | Central Bank | EUR | 40.29 | 40.37 | 40.04 |
 | Central Bank | USD | 37.23 | 37.30 | 37.21 |
 | Central Money Exchange | EUR | 40.06 | 40.15 | 40.00 |
-| Central Money Exchange | USD | 37.26 | 37.35 | 37.25 |
-| DSB | EUR | 40.23 | 40.46 | 39.93 |
+| Central Money Exchange | USD | 37.27 | 37.35 | 37.25 |
+| DSB | EUR | 40.22 | 40.46 | 39.93 |
 | DSB | EUR/USD | 1.07 | 1.08 | 1.06 |
 | DSB | USD | 36.85 | 36.88 | 36.81 |
 | Finabank | EUR | 40.43 | 40.43 | 40.43 |
