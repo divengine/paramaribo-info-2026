@@ -1,0 +1,20 @@
+{
+  "USD": {
+    "buy": "36.81",
+    "sell": "37.56",
+    "updated_on": "2026-12-04",
+    "updated_on_time": "00:00:00"
+  },
+  "EUR": {
+    "buy": "39.93",
+    "sell": "40.74",
+    "updated_on": "2026-12-04",
+    "updated_on_time": "00:00:00"
+  },
+  "EUR/USD": {
+    "buy": "1.063",
+    "sell": "1.107",
+    "updated_on": "2026-12-04",
+    "updated_on_time": "00:00:00"
+  }
+}
