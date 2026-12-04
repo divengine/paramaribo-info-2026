@@ -293,8 +293,8 @@
 | Godo | USD | 37.13 | 37.33 | 36.98 |
 | Hakrinbank | EUR | 40.43 | 40.50 | 40.30 |
 | Hakrinbank | USD | 37.17 | 37.30 | 37.10 |
-| VCB Bank | EUR | 40.36 | 40.45 | 40.20 |
-| VCB Bank | USD | 37.11 | 37.25 | 37.05 |
+| VCB Bank | EUR | 40.37 | 40.45 | 40.20 |
+| VCB Bank | USD | 37.12 | 37.25 | 37.05 |
 
 
 ## About
