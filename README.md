@@ -280,7 +280,7 @@
 
 | Bank | Currency | Average | Maximum | Minimum |
 |------|----------|---------|---------|---------|
-| Central Bank | EUR | 40.23 | 40.37 | 39.86 |
+| Central Bank | EUR | 40.22 | 40.37 | 39.86 |
 | Central Bank | USD | 37.23 | 37.30 | 37.20 |
 | Central Money Exchange | EUR | 39.91 | 40.15 | 39.75 |
 | Central Money Exchange | USD | 37.29 | 37.35 | 37.20 |
@@ -294,7 +294,7 @@
 | Hakrinbank | EUR | 40.35 | 40.50 | 40.30 |
 | Hakrinbank | USD | 37.18 | 37.30 | 36.95 |
 | VCB Bank | EUR | 40.37 | 40.45 | 40.20 |
-| VCB Bank | USD | 37.15 | 37.30 | 37.05 |
+| VCB Bank | USD | 37.16 | 37.30 | 37.05 |
 
 
 ## About
