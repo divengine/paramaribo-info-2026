@@ -294,7 +294,7 @@
 | Hakrinbank | EUR | 40.31 | 40.50 | 40.05 |
 | Hakrinbank | USD | 37.12 | 37.30 | 36.95 |
 | VCB Bank | EUR | 40.32 | 40.45 | 40.05 |
-| VCB Bank | USD | 37.20 | 37.45 | 37.05 |
+| VCB Bank | USD | 37.21 | 37.45 | 37.05 |
 
 
 ## About
