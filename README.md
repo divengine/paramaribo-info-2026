@@ -289,12 +289,12 @@
 | DSB | USD | 36.93 | 37.17 | 36.81 |
 | Finabank | EUR | 40.32 | 40.43 | 40.05 |
 | Finabank | USD | 37.14 | 37.23 | 36.98 |
-| Godo | EUR | 40.32 | 40.66 | 40.02 |
+| Godo | EUR | 40.31 | 40.66 | 40.02 |
 | Godo | USD | 37.24 | 37.53 | 36.98 |
-| Hakrinbank | EUR | 40.31 | 40.50 | 40.05 |
+| Hakrinbank | EUR | 40.30 | 40.50 | 40.05 |
 | Hakrinbank | USD | 37.12 | 37.30 | 36.95 |
 | VCB Bank | EUR | 40.31 | 40.45 | 40.05 |
-| VCB Bank | USD | 37.21 | 37.45 | 37.05 |
+| VCB Bank | USD | 37.22 | 37.45 | 37.05 |
 
 
 ## About
