@@ -6,7 +6,7 @@
 
 | Bank | USD Buy | USD Sell | EUR Buy | EUR Sell |
 |------|---------|----------|---------|----------|
-| Central Bank | 37.32 | 37.60 | 39.89 | 40.25 |
+| Central Bank | 37.21 | 37.29 | 39.79 | 40.29 |
 | Central Money Exchange | 37.35 | 37.85 | 39.55 | 40.50 |
 | DSB | 37.17 | 37.93 | 39.80 | 40.62 |
 | Finabank | 37.25 | 37.94 | 40.05 | 40.74 |
@@ -294,7 +294,7 @@
 | Hakrinbank | EUR | 40.29 | 40.50 | 39.95 |
 | Hakrinbank | USD | 37.13 | 37.30 | 36.95 |
 | VCB Bank | EUR | 40.30 | 40.45 | 40.00 |
-| VCB Bank | USD | 37.22 | 37.45 | 37.05 |
+| VCB Bank | USD | 37.23 | 37.45 | 37.05 |
 
 
 ## About
