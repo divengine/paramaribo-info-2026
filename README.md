@@ -7,7 +7,7 @@
 | Bank | USD Buy | USD Sell | EUR Buy | EUR Sell |
 |------|---------|----------|---------|----------|
 | Central Bank | 37.21 | 37.29 | 39.79 | 40.29 |
-| Central Money Exchange | 37.35 | 37.85 | 39.55 | 40.50 |
+| Central Money Exchange | 37.25 | 37.55 | 39.50 | 40.35 |
 | DSB | 37.17 | 37.93 | 39.80 | 40.62 |
 | Finabank | 37.25 | 37.94 | 40.05 | 40.74 |
 | Godo | 37.26 | 37.94 | 40.08 | 40.74 |
@@ -282,7 +282,7 @@
 |------|----------|---------|---------|---------|
 | Central Bank | EUR | 40.11 | 40.37 | 39.59 |
 | Central Bank | USD | 37.22 | 37.34 | 37.18 |
-| Central Money Exchange | EUR | 39.83 | 40.15 | 39.55 |
+| Central Money Exchange | EUR | 39.83 | 40.15 | 39.50 |
 | Central Money Exchange | USD | 37.30 | 37.35 | 37.20 |
 | DSB | EUR | 40.07 | 40.46 | 39.80 |
 | DSB | EUR/USD | 1.06 | 1.08 | 1.05 |
