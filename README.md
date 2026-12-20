@@ -288,12 +288,12 @@
 | DSB | EUR/USD | 1.06 | 1.08 | 1.05 |
 | DSB | USD | 36.96 | 37.17 | 36.81 |
 | Finabank | EUR | 40.28 | 40.43 | 40.05 |
-| Finabank | USD | 37.15 | 37.25 | 36.98 |
+| Finabank | USD | 37.16 | 37.25 | 36.98 |
 | Godo | EUR | 40.29 | 40.66 | 40.02 |
 | Godo | USD | 37.24 | 37.53 | 36.98 |
 | Hakrinbank | EUR | 40.27 | 40.50 | 39.95 |
 | Hakrinbank | USD | 37.13 | 37.30 | 36.95 |
-| VCB Bank | EUR | 40.28 | 40.45 | 40.00 |
+| VCB Bank | EUR | 40.27 | 40.45 | 40.00 |
 | VCB Bank | USD | 37.24 | 37.45 | 37.05 |
 
 
