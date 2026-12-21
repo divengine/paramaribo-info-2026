@@ -1,0 +1,21 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Mon, 21 Dec 2026 08:04:01 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Cache-Control": "private",
+    "Server": "cloudflare",
+    "x-aspnetmvc-version": "5.2",
+    "x-aspnet-version": "4.0.30319",
+    "x-powered-by": "ASP.NET",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=GFAq7taherhWbZYHLH8lXo9YJg5L%2BpNi9mW47jPKIjLQNFhxbM5%2FVX5yDHH6Q2qHo%2F5x6BC42ixRrcJi1XW70jYEn7rVWjYfc7KCf110aQ%2FEe4V6W84Iop7g5yPiB04Jda6W9YdNE6A9\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "CF-RAY": "a6d55fa6086c375d-MIA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "text": "[{\"BuyUsdExchangeRate\":37.2500,\"BuyEuroExchangeRate\":39.5000,\"SaleUsdExchangeRate\":37.5500,\"SaleEuroExchangeRate\":40.3500,\"ExchangeUsdRate\":1.0425,\"ExchangeEuroRate\":1.0575,\"ExchangeUsdRateNew\":1.0575,\"ExchangeEuroRateNew\":1.0425,\"Day\":null,\"BusinessDate\":\"21-Dec-2026\",\"USDBalance\":1,\"EUROBalance\":1,\"UpdatedTime\":\"05:04 AM\",\"NonCashBuyUsdExchangeRate\":0.0001,\"NonCashBuyEuroExchangeRate\":0.0001,\"NonCashSaleUsdExchangeRate\":0.0002,\"NonCashSaleEuroExchangeRate\":0.0002,\"NonCashExchangeUsdRate\":0.0002,\"NonCashExchangeEuroRate\":0.0001,\"IsShow\":false,\"AnnounceHtml\":\"\"}]"
+}
