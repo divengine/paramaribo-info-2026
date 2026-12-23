@@ -6,7 +6,7 @@
 
 | Bank | USD Buy | USD Sell | EUR Buy | EUR Sell |
 |------|---------|----------|---------|----------|
-| Central Bank | 37.24 | 37.43 | 39.42 | 40.16 |
+| Central Bank | 37.17 | 37.24 | 39.65 | 40.08 |
 | Central Money Exchange | 37.25 | 37.55 | 39.30 | 40.30 |
 | DSB | 36.89 | 37.64 | 39.43 | 40.23 |
 | Finabank | 37.25 | 37.94 | 40.05 | 40.74 |
@@ -281,10 +281,10 @@
 | Bank | Currency | Average | Maximum | Minimum |
 |------|----------|---------|---------|---------|
 | Central Bank | EUR | 40.07 | 40.37 | 39.42 |
-| Central Bank | USD | 37.22 | 37.34 | 37.18 |
+| Central Bank | USD | 37.22 | 37.34 | 37.17 |
 | Central Money Exchange | EUR | 39.79 | 40.15 | 39.30 |
 | Central Money Exchange | USD | 37.30 | 37.35 | 37.20 |
-| DSB | EUR | 40.04 | 40.46 | 39.43 |
+| DSB | EUR | 40.03 | 40.46 | 39.43 |
 | DSB | EUR/USD | 1.06 | 1.08 | 1.05 |
 | DSB | USD | 36.97 | 37.17 | 36.81 |
 | Finabank | EUR | 40.27 | 40.43 | 40.05 |
