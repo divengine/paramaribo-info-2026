@@ -282,7 +282,7 @@
 |------|----------|---------|---------|---------|
 | Central Bank | EUR | 40.00 | 40.37 | 39.35 |
 | Central Bank | USD | 37.22 | 37.34 | 37.17 |
-| Central Money Exchange | EUR | 39.72 | 40.15 | 39.30 |
+| Central Money Exchange | EUR | 39.71 | 40.15 | 39.30 |
 | Central Money Exchange | USD | 37.29 | 37.35 | 37.20 |
 | DSB | EUR | 39.94 | 40.46 | 39.43 |
 | DSB | EUR/USD | 1.06 | 1.08 | 1.05 |
@@ -292,9 +292,9 @@
 | Godo | EUR | 40.19 | 40.66 | 39.69 |
 | Godo | USD | 37.22 | 37.53 | 36.98 |
 | Hakrinbank | EUR | 40.13 | 40.50 | 39.50 |
-| Hakrinbank | USD | 37.12 | 37.30 | 36.95 |
+| Hakrinbank | USD | 37.11 | 37.30 | 36.95 |
 | VCB Bank | EUR | 40.19 | 40.45 | 39.85 |
-| VCB Bank | USD | 37.23 | 37.45 | 37.05 |
+| VCB Bank | USD | 37.22 | 37.45 | 37.05 |
 
 
 ## About
