@@ -11,7 +11,7 @@
 | DSB | 36.89 | 37.64 | 39.43 | 40.23 |
 | Finabank | 37.25 | 37.94 | 40.05 | 40.74 |
 | Godo | 37.09 | 37.64 | 39.69 | 40.39 |
-| Hakrinbank | 37.00 | 37.63 | 39.50 | 40.39 |
+| Hakrinbank | 37.00 | 37.70 | 39.60 | 40.65 |
 | VCB Bank | 37.10 | 37.60 | 39.85 | 40.65 |
 
 
@@ -280,13 +280,13 @@
 
 | Bank | Currency | Average | Maximum | Minimum |
 |------|----------|---------|---------|---------|
-| Central Bank | EUR | 39.98 | 40.37 | 39.35 |
+| Central Bank | EUR | 39.97 | 40.37 | 39.35 |
 | Central Bank | USD | 37.22 | 37.34 | 37.17 |
 | Central Money Exchange | EUR | 39.70 | 40.15 | 39.30 |
 | Central Money Exchange | USD | 37.29 | 37.35 | 37.20 |
 | DSB | EUR | 39.92 | 40.46 | 39.43 |
 | DSB | EUR/USD | 1.06 | 1.08 | 1.05 |
-| DSB | USD | 36.96 | 37.17 | 36.81 |
+| DSB | USD | 36.95 | 37.17 | 36.81 |
 | Finabank | EUR | 40.27 | 40.43 | 40.05 |
 | Finabank | USD | 37.16 | 37.25 | 36.98 |
 | Godo | EUR | 40.17 | 40.66 | 39.69 |
