@@ -280,7 +280,7 @@
 
 | Bank | Currency | Average | Maximum | Minimum |
 |------|----------|---------|---------|---------|
-| Central Bank | EUR | 39.96 | 40.37 | 39.30 |
+| Central Bank | EUR | 39.95 | 40.37 | 39.30 |
 | Central Bank | USD | 37.22 | 37.34 | 37.17 |
 | Central Money Exchange | EUR | 39.68 | 40.15 | 39.20 |
 | Central Money Exchange | USD | 37.29 | 37.35 | 37.20 |
