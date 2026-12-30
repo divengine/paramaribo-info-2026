@@ -291,7 +291,7 @@
 | Finabank | USD | 37.16 | 37.25 | 36.98 |
 | Godo | EUR | 40.13 | 40.66 | 39.64 |
 | Godo | USD | 37.21 | 37.53 | 36.98 |
-| Hakrinbank | EUR | 40.08 | 40.50 | 39.50 |
+| Hakrinbank | EUR | 40.07 | 40.50 | 39.50 |
 | Hakrinbank | USD | 37.10 | 37.30 | 36.95 |
 | VCB Bank | EUR | 40.15 | 40.45 | 39.75 |
 | VCB Bank | USD | 37.22 | 37.45 | 37.05 |
