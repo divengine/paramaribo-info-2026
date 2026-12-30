@@ -12,7 +12,7 @@
 | Finabank | 37.25 | 37.94 | 40.05 | 40.74 |
 | Godo | 37.18 | 37.72 | 39.62 | 40.54 |
 | Hakrinbank | 37.00 | 37.72 | 39.70 | 40.54 |
-| VCB Bank | 37.25 | 37.75 | 39.75 | 40.55 |
+| VCB Bank | 37.20 | 37.70 | 39.75 | 40.55 |
 
 
 ## Trend Graphs (90 Days)
@@ -280,9 +280,9 @@
 
 | Bank | Currency | Average | Maximum | Minimum |
 |------|----------|---------|---------|---------|
-| Central Bank | EUR | 39.94 | 40.37 | 39.22 |
+| Central Bank | EUR | 39.93 | 40.37 | 39.22 |
 | Central Bank | USD | 37.21 | 37.34 | 37.17 |
-| Central Money Exchange | EUR | 39.66 | 40.15 | 39.05 |
+| Central Money Exchange | EUR | 39.65 | 40.15 | 39.05 |
 | Central Money Exchange | USD | 37.29 | 37.35 | 37.20 |
 | DSB | EUR | 39.88 | 40.46 | 39.43 |
 | DSB | EUR/USD | 1.06 | 1.08 | 1.05 |
