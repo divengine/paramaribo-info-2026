@@ -280,6 +280,13 @@
 
 | Bank | Currency | Average | Maximum | Minimum |
 |------|----------|---------|---------|---------|
+| Central Money Exchange | EUR | 39.00 | 39.00 | 39.00 |
+| Central Money Exchange | USD | 37.25 | 37.25 | 37.25 |
+| DSB | EUR | 39.14 | 39.14 | 39.14 |
+| DSB | EUR/USD | 1.04 | 1.04 | 1.04 |
+| DSB | USD | 36.97 | 36.97 | 36.97 |
+| Godo | EUR | 39.60 | 39.60 | 39.60 |
+| Godo | USD | 37.11 | 37.11 | 37.11 |
 | VCB Bank | EUR | 39.75 | 39.75 | 39.75 |
 | VCB Bank | USD | 37.20 | 37.20 | 37.20 |
 
